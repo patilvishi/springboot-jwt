@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: spring-boot-jwt
+  wt:
+    secret: *********   # replace with a strong secret in prod
+    expiration-seconds: 3600
